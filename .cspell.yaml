@@ -1,0 +1,9 @@
+# https://github.com/streetsidesoftware/cspell-dicts
+$schema: https://raw.githubusercontent.com/streetsidesoftware/cspell/main/cspell.schema.json
+version: "0.2"
+ignorePaths:
+  - ".git"
+  - ".jj"
+words:
+  - "taskwarrior"
+  - "tauri"
