@@ -5,6 +5,8 @@
 The repo is a colocated Jujutsu + Git repository (`.jj/` and `.git/`).  
 Prefer `jj` commands for history operations.
 
+No product code yet. Product and Architecture describe the target design.
+
 ## Product
 
 **dawn** is a local-first GTD task manager (Taskwarrior-like CLI, Things3-like GUI) with these parts:
