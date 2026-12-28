@@ -12,8 +12,12 @@ hook_require rustfmt cargo
 FMT_OUTPUT=$(rustfmt +nightly "$FILE_PATH" 2>&1)
 FMT_EXIT_CODE=$?
 
-LINT_OUTPUT=$(cargo clippy --workspace --message-format=short -- -D warnings 2>&1)
-LINT_EXIT_CODE=$?
+LINT_OUTPUT=""
+LINT_EXIT_CODE=0
+if [[ -f Cargo.toml ]]; then
+    LINT_OUTPUT=$(cargo clippy --workspace --all-targets --message-format=short -- -D warnings 2>&1)
+    LINT_EXIT_CODE=$?
+fi
 
 [[ $FMT_EXIT_CODE -eq 0 && $LINT_EXIT_CODE -eq 0 ]] && exit 0
 

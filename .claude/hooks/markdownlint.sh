@@ -7,7 +7,7 @@ source "$(dirname "${BASH_SOURCE[0]}")/lib/hook.sh"
 hook_accept '\.md$'
 hook_require markdownlint-cli2
 
-LINT_OUTPUT=$(markdownlint-cli2 "$FILE_PATH" 2>&1)
+LINT_OUTPUT=$(markdownlint-cli2 ":$FILE_PATH" 2>&1)
 LINT_EXIT_CODE=$?
 
 [[ $LINT_EXIT_CODE -eq 0 ]] && exit 0
