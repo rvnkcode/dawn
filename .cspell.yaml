@@ -1,9 +1,12 @@
-# https://github.com/streetsidesoftware/cspell-dicts
 $schema: https://raw.githubusercontent.com/streetsidesoftware/cspell/main/cspell.schema.json
 version: "0.2"
+# https://github.com/streetsidesoftware/cspell-dicts
+dictionaries:
+  - rust-crates
 ignorePaths:
   - ".git"
   - ".jj"
 words:
+  - "pocketmage"
   - "taskwarrior"
   - "tauri"
