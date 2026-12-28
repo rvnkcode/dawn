@@ -34,8 +34,9 @@ Review GitHub Copilot's review comments on a pull request and provide recommenda
    - Copilot's own comments are those whose `user` is `Copilot` or `copilot-pull-request-reviewer`.
      Both logins occur in practice: inline comments come from `Copilot`, the review summary from
      `copilot-pull-request-reviewer`.
-   - A Copilot comment whose `id` appears as another comment's `in_reply_to` has already been
-     answered. Report it as already addressed rather than raising it again.
+   - A Copilot comment whose `id` appears as another comment's `in_reply_to` has a reply. Read the
+     replies. Report it as already addressed only when they show it was fixed or declined with a
+     reason; otherwise evaluate it as open and mention the reply.
    - `line` is `null` when the comment is outdated, meaning the diff moved after the review. Mark
      it outdated and anchor on the comment's `diff_hunk` instead of a line number.
 
