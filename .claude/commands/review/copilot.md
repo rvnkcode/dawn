@@ -26,7 +26,7 @@ Review GitHub Copilot's review comments on a pull request and provide recommenda
 
    ```bash
    gh api --paginate repos/{owner}/{repo}/pulls/{number}/comments \
-     --jq '.[] | {id, user: .user.login, path, line, in_reply_to: .in_reply_to_id, body}'
+     --jq '.[] | {id, user: .user.login, path, line, diff_hunk, in_reply_to: .in_reply_to_id, body}'
    ```
 
    - `--paginate` is required. Without it the API returns only the first page (30 comments) and
