@@ -4,7 +4,7 @@ set -euo pipefail
 
 : "${TW_SANDBOX:?set it first, e.g. export TW_SANDBOX=\$(mktemp -d)}"
 if [[ "$TW_SANDBOX" != /* ]]; then
-    echo "tw-sandbox: TW_SANDBOX must be an absolute path: $TW_SANDBOX" >&2
+    echo "tw-sandbox.sh: TW_SANDBOX must be an absolute path: $TW_SANDBOX" >&2
     exit 1
 fi
 
