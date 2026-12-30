@@ -21,7 +21,7 @@ wrong.
 | Man page source | `$TW/doc/man/*.in` | Documented contract of this revision |
 | Installed man pages | `man task`, `man taskrc`, `man task-color`, `man task-sync` | Documented contract of the installed binary |
 | Official site | <https://taskwarrior.org/docs/> | Concepts, rationale, examples |
-| Installed binary | `scripts/tw-sandbox` | Confirming behavior |
+| Installed binary | `scripts/tw-sandbox.sh` | Confirming behavior |
 
 If the checkout is missing, ask the user where it is.
 
@@ -76,7 +76,7 @@ Things that mislead:
    `task` reads and writes the user's real task data:
 
    ```bash
-   S="/path/to/taskwarrior-spec/scripts/tw-sandbox" # use the real absolute path
+   S="/path/to/taskwarrior-spec/scripts/tw-sandbox.sh" # use the real absolute path
    export TW_SANDBOX=$(mktemp -d) # one directory per experiment
    $S add "pay rent" due:tomorrow recur:monthly
    $S list # generates the recurring instances
